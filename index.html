@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Luxe | Premium Luxury Bakery</title>
+    <meta name="description" content="Indulge in the finest luxury cakes at Sweet Luxe. Handcrafted with love and elegance for your most precious moments.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Sweet Luxe</a>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#products">Cakes</a>
+                <a href="#customize">Customize</a>
+                <a href="#" class="cart-icon" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content fade-in">
+            <h1>Delight in Every Bite</h1>
+            <p>Experience the ultimate luxury in every layer of our handcrafted cakes.</p>
+            <a href="#products" class="btn">Order Now</a>
+        </div>
+    </header>
+
+    <!-- Product Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title fade-in">Our Signature Collections</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Customize Section -->
+    <section class="customize" id="customize">
+        <div class="container fade-in">
+            <div class="customize-wrapper">
+                <div class="customize-content">
+                    <h2 class="section-title">Personalize Your Cake</h2>
+                    <p>Make your celebration even more special with a custom message and size.</p>
+                    <form id="customize-form">
+                        <div class="form-group">
+                            <label for="cake-name">Name/Message on Cake</label>
+                            <input type="text" id="cake-name" placeholder="E.g., Happy Birthday Sarah" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cake-size">Select Size</label>
+                            <select id="cake-size">
+                                <option value="small">Small (6") - ₹800</option>
+                                <option value="medium" selected>Medium (8") - ₹1200</option>
+                                <option value="large">Large (10") - ₹1800</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn gold-btn">Add Customized Cake</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3 class="logo">Sweet Luxe</h3>
+                    <p>Crafting moments of sweetness with premium ingredients and artistic designs.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Lane, Sweet City</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> hello@sweetluxe.com</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sweet Luxe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar (Optional UI enhancement) -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">₹0</span>
+            </div>
+            <button class="btn checkout-btn">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
